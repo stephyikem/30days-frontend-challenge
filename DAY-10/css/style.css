@@ -1,0 +1,49 @@
+body {
+    background-color: #B2C822;
+
+}
+
+
+p {
+    color: black;
+
+}
+
+h1,
+p,
+a {
+
+    color: red;
+}
+
+.card {
+    background-color: white;
+}
+
+#main-title {
+    text-transform: uppercase;
+}
+
+
+h1,
+h2,
+h3 {
+    color: aqua;
+}
+
+nav a {
+    color: pink;
+}
+
+
+a:hover {
+    color: green;
+}
+
+::selection {
+    color: #C82289;
+}
+
+p::linked {
+    color: #22B6C8;
+}
