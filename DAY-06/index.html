@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+</head>
+
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>STUDENT DETAILS</legend>
+
+            <label for="Full Name"> Full Name:</label>
+            <input required type="text" id="Full Name" name="Full Name">
+            <br> <br>
+
+            <label for="email">Email:</label>
+            <input required type="email" id="email" name:"email" placeholder="steph909@example.com">
+            <br> <br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name:"password">
+            <br> <br>
+
+            <label for="Date-of-birth">Date of birth:</label>
+            <input type="date" id="Date-of-birth" name="date-of-birth">
+        </fieldset>
+        <br> <br>
+
+        <fieldset>
+            <legend>Gender</legend>
+            <label for="male" class="radio">Male</label>
+            <input type="radio" id="male" name=gender value="male">
+            <label for="female" class="radio">Female</label>
+            <input type="radio" id="female" name=gender value="female">
+        </fieldset>
+        <br> <br>
+
+        <fieldset>
+            <legend>COURSES</legend>
+            <select name="courses" id="courses">
+                <option value="" disabled selected>Select an option </option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JAVASCRIPT</option>
+            </select>
+        </fieldset>
+        <br> <br>
+
+        <fieldset>
+            <legend>INTEREST</legend>
+            <label for="sports" class="checkbox">Sports</label>
+            <input type="checkbox" id="sports" name="Interests" value="sports" <label for="Music"
+                class="checkbox">Music</label>
+            <input type="checkbox" id="Music" name="Interests" value="Music">
+
+            <label for="Coding" class="checkbox">Coding</label>
+            <input type="checkbox" id="Coding" name="Interests" value="Coding" <label for="Art"
+                class="checkbox">Art</label>
+            <input type="checkbox" id="Art" name="interest" value="Art" <label for="Reading"
+                class="checkbox">Reading</label>
+            <input type="checkbox" id="Reading" name="interest" value="Reading" <label for="Gaming"
+                class="checkbox">Gaming</label>
+            <input type="checkbox" id="Gaming" name="interest" value="Gaming">
+        </fieldset>
+        <br> <br>
+        <label for="msg">Message:</label>
+        <textarea id="message" name="message" cols="20" rows="5">
+    </textarea>
+        <br> <br>
+
+        <button type="submit">Submit</button>
+        <button type="submit">Reset</button>
+
+
+</body>
+
+</html>
